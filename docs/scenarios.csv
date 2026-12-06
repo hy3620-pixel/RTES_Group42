@@ -1,0 +1,10 @@
+scenario,peak_score,alerts,latency_s
+Convulsion 40 s,5,1,5.1
+Convulsion 20 s,5,1,5.1
+Violent (clipping),5,1,5.1
+Brief jolt 1 s,2,0,-1.0
+Running,0,0,-1.0
+Brushing teeth,0,0,-1.0
+Walking,0,0,-1.0
+Clapping,0,0,-1.0
+Rest,0,0,-1.0

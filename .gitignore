@@ -1,0 +1,6 @@
+.pio
+.vscode
+test_host/test_dsp
+test_host/test_detector
+test_host/export_timeline
+__pycache__/
